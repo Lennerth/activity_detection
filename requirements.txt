@@ -1,0 +1,22 @@
+# Core dependencies for the Streamlit app
+streamlit>=1.28.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+ruptures>=1.1.0
+plotly>=5.15.0
+
+# Optional: Gemini integration
+google-genai>=2.4.0
+
+# Notebook dependencies (optional for app-only use)
+matplotlib>=3.7.0
+pandas>=2.0.0
+
+# Advanced notebook methods (optional)
+PyWavelets>=1.4.0  # For DWT section
+umap-learn>=0.5.0  # For CLIP section dimensionality reduction
+scikit-learn>=1.3.0  # For PCA and other ML utilities
+scipy>=1.11.0  # For signal processing
+
+# For video codec support (optional but recommended)
+# imageio-ffmpeg>=0.4.9  # Alternative video encoding
